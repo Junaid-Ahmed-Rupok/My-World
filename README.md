@@ -10,7 +10,7 @@
 
 [![Live Site](https://img.shields.io/badge/🌐_Live_Site-View_Portfolio-00e5ff?style=for-the-badge&labelColor=050810)](https://junaid-ahmed-rupok.github.io/My-World/)
 [![License](https://img.shields.io/badge/License-MIT-22C55E?style=for-the-badge&labelColor=050810)](LICENSE)
-[![Made with](https://img.shields.io/badge/Built_with-HTML_·_CSS_·_JS-7c3aed?style=for-the-badge&labelColor=050810)]()
+![Made with](https://img.shields.io/badge/Built_with-HTML_·_CSS_·_JS-7c3aed?style=for-the-badge&labelColor=050810)
 
 <br/>
 
